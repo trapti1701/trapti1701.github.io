@@ -1,0 +1,171 @@
+---
+import '../styles/global.css';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>Contact | Trapti Bairagi</title>
+
+  <style>
+    .contact-hero {
+      padding: 110px 0 90px;
+    }
+
+    .contact-hero h1 {
+      font-size: 56px;
+      line-height: 1.05;
+      max-width: 760px;
+      margin-bottom: 28px;
+    }
+
+    .contact-hero p {
+      max-width: 700px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    .contact-grid {
+      padding: 70px 0 100px;
+      border-top: 1px solid var(--border);
+
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+    }
+
+    .contact-block h2 {
+      font-size: 28px;
+      margin-bottom: 18px;
+    }
+
+    .contact-block p {
+      line-height: 1.7;
+      max-width: 480px;
+      margin-bottom: 25px;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .contact-links a {
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+    }
+
+    .contact-links a:hover {
+      opacity: 0.65;
+    }
+
+    .contact-note {
+      padding: 35px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+
+    .contact-note h3 {
+      font-size: 19px;
+      margin-bottom: 12px;
+    }
+
+    .contact-note p {
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    @media (max-width: 800px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+      }
+
+      .contact-hero h1 {
+        font-size: 42px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <Navbar />
+
+  <main class="container">
+
+    <section class="contact-hero">
+
+      <div class="section-label">
+        LET'S CONNECT
+      </div>
+
+      <h1>
+        Have a question, opportunity or analytics problem worth discussing?
+      </h1>
+
+      <p>
+        I’m always interested in conversations around analytics,
+        data science, AI-enabled solutions, business strategy and meaningful data-driven work.
+      </p>
+
+    </section>
+
+
+    <section class="contact-grid">
+
+      <div class="contact-block">
+
+        <h2>Get in touch</h2>
+
+        <p>
+          The easiest way to reach me is through email or LinkedIn.
+        </p>
+
+        <div class="contact-links">
+          <a href="mailto:trapti.bairagi1701@gmail.com">
+            Email Me ↗
+          </a>
+
+            <a
+            href="https://www.linkedin.com/in/trapti-bairagi/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >
+            LinkedIn ↗
+            </a>
+
+          <a href="/projects">
+            Explore My Work →
+          </a>
+        </div>
+
+      </div>
+
+
+      <div class="contact-note">
+
+        <h3>What I’m open to</h3>
+
+        <p>
+          Analytics and data science opportunities, AI-enabled analytics and
+          automation, project collaborations, and conversations around solving
+          complex business problems with data.
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <Footer />
+
+</body>
+</html>

@@ -1,0 +1,441 @@
+---
+import '../styles/global.css';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>About | Analytics Portfolio</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #262626;
+      background: #ffffff;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 20px;
+    }
+
+    .hero {
+      padding: 90px 0 80px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      line-height: 1.08;
+      margin-bottom: 25px;
+      max-width: 700px;
+    }
+
+    .hero p {
+      font-size: 19px;
+      line-height: 1.6;
+      color: #555;
+      max-width: 700px;
+    }
+
+    .profile-photo {
+      width: 100%;
+      max-width: 440px;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      border-radius: 4px;
+    }   
+
+    .profile-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .section {
+      padding: 80px 0;
+      border-top: 1px solid #ddd;
+    }
+
+    .section-number {
+      font-size: 12px;
+      color: #777;
+      margin-bottom: 15px;
+    }
+
+    .section h2 {
+      font-size: 36px;
+      margin-bottom: 25px;
+    }
+
+    .section p {
+      max-width: 760px;
+      line-height: 1.7;
+      color: #555;
+    }
+
+    .focus-grid {
+      margin-top: 35px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .focus-card {
+      border: 1px solid #ccc;
+      padding: 25px;
+      min-height: 140px;
+    }
+
+    .focus-card h3 {
+      font-size: 17px;
+      margin-bottom: 10px;
+    }
+
+    .focus-card p {
+      font-size: 14px;
+    }
+
+    .skills {
+      margin-top: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill {
+      border: 1px solid #bbb;
+      border-radius: 20px;
+      padding: 8px 13px;
+      font-size: 13px;
+    }
+
+    .experience-intro {
+      max-width: 720px;
+      font-size: 16px;
+      line-height: 1.7;
+      margin-bottom: 45px;
+    }
+
+    .timeline {
+      border-top: 1px solid var(--border);
+    }
+
+    .timeline-item {
+      padding: 30px 0;
+      border-bottom: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 190px 1fr;
+      gap: 50px;
+    }
+
+    .timeline-item:last-child {
+      border-bottom: none;
+    }
+    .timeline-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .timeline-content h3 {
+      font-size: 20px;
+      margin-bottom: 3px;
+    }
+
+    .timeline-content h4 {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 13px;
+    }
+
+    .timeline-content p {
+      max-width: 650px;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .cta {
+      padding: 90px 0;
+      border-top: 1px solid #bbb;
+    }
+
+    .cta h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .cta-links {
+      display: flex;
+      gap: 30px;
+      margin-top: 25px;
+    }
+
+    .cta-links a {
+      text-decoration: none;
+      font-weight: bold;
+      color: #222;
+    }
+
+    @media (max-width: 800px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .focus-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <Navbar />
+
+  <hr class="divider" />
+
+  <div class="container">
+
+    <section class="hero">
+
+      <div>
+        <div class="eyebrow">ABOUT</div>
+
+        <h1>
+          I combine analytical depth, business context and AI-enabled tools
+          to understand what is happening, why it is happening, and what
+          decisions should come next.
+        </h1>
+
+        <p>
+          I combine analytical depth with business context to understand what is happening, why it is happening, and what decisions should come next.
+        </p>
+      </div>
+
+      <div class="profile-photo">
+        <img
+        src="/images/profile-photo.jpg"
+        alt="Trapti Bairagi"
+        />
+      </div>
+
+    </section>
+
+
+    <section class="section">
+
+      <div class="section-number">01</div>
+
+      <h2>What I Work On</h2>
+
+      <p>
+        A concise overview of the analytical areas I focus on.
+      </p>
+
+      <div class="focus-grid">
+
+        <div class="focus-card">
+          <h3>Customer Analytics</h3>
+          <p>Segmentation, retention, lifetime value and customer behavior.</p>
+        </div>
+
+        <div class="focus-card">
+          <h3>Forecasting</h3>
+          <p>Demand modeling, time series analysis and business planning.</p>
+        </div>
+
+        <div class="focus-card">
+          <h3>Marketing Analytics</h3>
+          <p>Measurement, attribution, experimentation and optimization.</p>
+        </div>
+
+        <div class="focus-card">
+          <h3>Commercial Analytics</h3>
+          <p>Sales performance, funnel analysis and growth opportunities.</p>
+        </div>
+
+        <div class="focus-card">
+          <h3>Experimentation</h3>
+          <p>A/B testing, causal measurement and decision support.</p>
+        </div>
+
+        <div class="focus-card">
+          <h3>Business Intelligence</h3>
+          <p>KPI frameworks, dashboards and executive reporting.</p>
+        </div>
+
+        <div class="focus-card">
+        <h3>AI & Intelligent Analytics</h3>
+        <p>
+          AI-enabled analysis, intelligent automation and data-driven decision support.
+        </p>
+      </div>
+      </div>
+
+    </section>
+
+
+    <section class="section">
+
+      <div class="section-number">02</div>
+
+      <h2>Tools & Methods</h2>
+
+      <p>
+        The technical toolkit behind the case studies in this portfolio.
+      </p>
+
+      <div class="skills">
+        <div class="skill">Python</div>
+        <div class="skill">SQL</div>
+        <div class="skill">Tableau</div>
+        <div class="skill">Power BI</div>
+        <div class="skill">Databricks</div>
+        <div class="skill">Forecasting</div>
+        <div class="skill">Experimentation</div>
+        <div class="skill">Machine Learning</div>
+        <div class="skill">Customer Analytics</div>
+        <div class="skill">Generative AI</div>
+        <div class="skill">AI Analytics</div>
+      </div>
+    </section>
+
+    <section class="section">
+
+        <div class="section-number">03</div>
+
+        <h2>Experience</h2>
+
+        <p class="experience-intro">
+            Experience applying analytics to commercial, customer and growth
+            decisions across automotive, consumer products, retail, eCommerce
+            and B2B businesses.
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+            <div class="timeline-meta">
+                <span>Jan 2024 — Present</span>
+                <span>Automotive</span>
+            </div>
+
+            <div class="timeline-content">
+                <h3>Senior Data Analyst</h3>
+                <h4>Rivian</h4>
+
+                <p>
+                Commercial insights and data science across customer funnel,
+                market opportunity, forecasting, experimentation and sales performance.
+                </p>
+            </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+            <div class="timeline-meta">
+                <span>Jan 2021 — Aug 2023</span>
+                <span>Consumer Products, Retail & eCommerce</span>
+            </div>
+
+            <div class="timeline-content">
+                <h3>Sales & Marketing Analytics</h3>
+                <h4>Welspun Living</h4>
+
+                <p>
+                Customer, marketing and commercial analytics across segmentation,
+                retention, demand forecasting, pricing and performance measurement.
+                </p>
+            </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+            <div class="timeline-meta">
+                <span>Dec 2017 — Dec 2020</span>
+                <span>B2B Trading</span>
+            </div>
+
+            <div class="timeline-content">
+                <h3>Business Analytics</h3>
+                <h4>Texperts India Pvt Ltd</h4>
+
+                <p>
+                Business analytics across market opportunity, sales strategy,
+                forecasting, pricing and executive performance reporting.
+                </p>
+            </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="cta">
+
+      <h2>Want the full professional background?</h2>
+
+      <p>
+        Contact me, LinkedIn profile or selected analytics projects.
+      </p>
+
+      <div class="cta-links">
+        
+        <a 
+          href="mailto:trapti.bairagi1701@gmail.com">
+          Email Me ↗
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/trapti-bairagi/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+        LinkedIn ↗
+        </a>
+        <a href="/projects">Explore Projects →</a>
+      </div>
+
+    </section>
+
+  </div>
+<Footer />
+</body>
+
+</html>

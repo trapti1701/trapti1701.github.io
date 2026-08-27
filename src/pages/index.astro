@@ -1,11 +1,615 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import '../styles/global.css';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>Trapti Bairagi | Analytics Portfolio</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 20px;
+    }
+
+
+
+    /* HERO */
+
+    .hero {
+      padding: 110px 0 100px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: #292929;
+      color: white;
+      border-radius: 20px;
+      padding: 6px 12px;
+      font-size: 10px;
+      font-weight: bold;
+      margin-bottom: 28px;
+    }
+
+    .hero h1 {
+      font-size: 58px;
+      line-height: 1.05;
+      max-width: 850px;
+      margin-bottom: 30px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      line-height: 1.6;
+      max-width: 720px;
+      color: #555;
+    }
+
+    .hero-link {
+      display: inline-block;
+      margin-top: 35px;
+      text-decoration: none;
+      color: #222;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    /* GENERAL SECTIONS */
+
+    .section {
+      padding: 90px 0;
+      border-top: 1px solid #ccc;
+    }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .section-heading {
+      font-size: 40px;
+      line-height: 1.15;
+      max-width: 650px;
+      margin-bottom: 45px;
+    }
+
+	.section-note {
+ 	  max-width: 760px;
+  	  margin-top: -20px;
+  	  margin-bottom: 45px;
+  	  font-size: 15px;
+  	  line-height: 1.6;
+  	  color: var(--text-muted);
+	}
+
+    /* FEATURED PROJECTS */
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 50px;
+    }
+
+    .project-card {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      transition: transform 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .card-top {
+      background: #292929;
+      color: white;
+      min-height: 105px;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 15px;
+      border-radius: 7px 7px 0 0;
+    }
+
+    .card-title {
+      font-size: 19px;
+      line-height: 1.2;
+      font-weight: 650;
+      max-width: 78%;
+    }
+
+    .case-label {
+      border: 1px solid white;
+      border-radius: 20px;
+      padding: 5px 9px;
+      font-size: 8px;
+      white-space: nowrap;
+    }
+
+    .card-image {
+      height: 330px;
+      background: linear-gradient(135deg, #dedede, #929292);
+      border-radius: 0 0 7px 7px;
+      position: relative;
+    }
+
+    .arrow {
+      position: absolute;
+      right: 18px;
+      bottom: 18px;
+      width: 38px;
+      height: 38px;
+      background: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+
+    .all-projects {
+      display: inline-block;
+      margin-top: 40px;
+      color: #222;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    /* WHAT I DO */
+
+    .capability-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border-top: 1px solid #ccc;
+    }
+
+    .capability {
+      padding: 35px 30px 35px 0;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .capability:nth-child(even) {
+      padding-left: 30px;
+      border-left: 1px solid #ccc;
+    }
+
+    .capability h3 {
+      font-size: 21px;
+      margin-bottom: 12px;
+    }
+
+    .capability p {
+      color: #666;
+      line-height: 1.6;
+      max-width: 430px;
+    }
+
+    /* ABOUT */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .about-copy h2 {
+      font-size: 40px;
+      line-height: 1.15;
+      margin-bottom: 25px;
+    }
+
+    .about-copy p {
+      color: #555;
+      line-height: 1.7;
+      font-size: 17px;
+    }
+
+    .about-copy a {
+      display: inline-block;
+      margin-top: 30px;
+      color: #222;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .about-image {
+      width: 100%;
+      height: 390px;
+      overflow: hidden;
+      border-radius: 4px;
+	}
+
+	.about-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+	}
+
+    /* TOOLS */
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      border: 1px solid #bbb;
+      border-radius: 30px;
+      padding: 10px 16px;
+      font-size: 13px;
+    }
+
+    /* FINAL CTA */
+
+    .final-cta {
+      padding: 100px 0;
+      border-top: 1px solid #bbb;
+    }
+
+    .final-cta h2 {
+      font-size: 46px;
+      max-width: 700px;
+      line-height: 1.1;
+      margin-bottom: 25px;
+    }
+
+    .final-cta p {
+      color: #555;
+      font-size: 17px;
+      line-height: 1.6;
+      max-width: 650px;
+    }
+
+    .cta-links {
+      display: flex;
+      gap: 30px;
+      margin-top: 35px;
+    }
+
+    .cta-links a {
+      text-decoration: none;
+      color: #222;
+      font-weight: 700;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 800px) {
+
+      .hero h1 {
+        font-size: 42px;
+      }
+
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .capability-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .capability:nth-child(even) {
+        padding-left: 0;
+        border-left: none;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <Navbar />
+
+
+  <!-- HERO -->
+
+  <div class="container">
+
+    <section class="hero">
+
+      <div class="eyebrow">
+        ANALYTICS • DATA SCIENCE • AI • STRATEGY
+      </div>
+
+      <h1>
+        Turning complex data into clear business decisions.
+      </h1>
+
+      <p>
+        I use analytics, data science, experimentation and AI-enabled
+        solutions to uncover opportunities, explain performance and help
+        businesses make better decisions.
+      </p>
+
+      <a class="hero-link" href="/projects">
+        Explore Selected Work →
+      </a>
+
+    </section>
+
+  </div>
+
+
+  <!-- SELECTED WORK -->
+
+  <section class="section">
+
+    <div class="container">
+
+      <div class="section-label">
+        SELECTED WORK
+      </div>
+
+      <h2 class="section-heading">
+        Analytics applied to real business problems.
+      </h2>
+	   
+	  <p class="section-note">
+        Representative case studies built with synthetic or anonymized data
+        to demonstrate real-world analytical approaches and methodologies.
+     </p>
+		
+
+      <div class="project-grid">
+
+        <a class="project-card" href="#">
+
+          <div class="card-top">
+
+            <div class="card-title">
+              Demand Forecasting & Business Planning
+            </div>
+
+            <div class="case-label">
+              CASE STUDY
+            </div>
+
+          </div>
+
+          <div class="card-image">
+            <div class="arrow">↗</div>
+          </div>
+
+        </a>
+
+
+        <a
+          class="project-card"
+          href="/projects/customer-segmentation"
+        >
+
+          <div class="card-top">
+
+            <div class="card-title">
+              Customer Segmentation & Targeting
+            </div>
+
+            <div class="case-label">
+              CASE STUDY
+            </div>
+
+          </div>
+
+          <div class="card-image">
+            <div class="arrow">↗</div>
+          </div>
+
+        </a>
+
+      </div>
+
+
+      <a class="all-projects" href="/projects">
+        View All Projects →
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- WHAT I DO -->
+
+  <section class="section">
+
+    <div class="container">
+
+      <div class="section-label">
+        WHAT I DO
+      </div>
+
+      <h2 class="section-heading">
+        Connecting analytical methods with business decisions.
+      </h2>
+
+
+      <div class="capability-grid">
+
+        <div class="capability">
+          <h3>Customer Analytics</h3>
+          <p>
+            Understand customer behavior, value, retention
+            and opportunities for targeted growth.
+          </p>
+        </div>
+
+        <div class="capability">
+          <h3>Forecasting & Planning</h3>
+          <p>
+            Translate historical patterns, seasonality and
+            business drivers into forward-looking forecasts.
+          </p>
+        </div>
+
+        <div class="capability">
+          <h3>Marketing Measurement</h3>
+          <p>
+            Evaluate marketing effectiveness, channel contribution
+            and opportunities to improve investment decisions.
+          </p>
+        </div>
+
+        <div class="capability">
+          <h3>Experimentation</h3>
+          <p>
+            Use controlled experiments and causal methods to
+            understand what actually drives business outcomes.
+          </p>
+        </div>
+
+        <div class="capability">
+          <h3>AI & Intelligent Automation</h3>
+          <p>
+            Apply AI-enabled analytics, intelligent workflows and automation
+            to make data easier to access, interpret and act on.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ABOUT PREVIEW -->
+
+  <section class="section">
+
+    <div class="container">
+
+      <div class="about-grid">
+
+        <div class="about-copy">
+
+          <div class="section-label">
+            ABOUT
+          </div>
+
+          <h2>
+            Analytics with a business-first perspective.
+          </h2>
+
+          <p>
+            I focus on translating complex analytical work into
+            insights that business teams can understand, trust
+            and act on.
+          </p>
+
+          <a href="/about">
+            More About Me →
+          </a>
+
+        </div>
+
+
+        <div class="about-image">
+  			<img
+			src="/images/about-image.jpg"
+			alt="Analytics workspace"
+  			/>
+		</div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- TOOLS -->
+
+  <section class="section">
+
+    <div class="container">
+
+      <div class="section-label">
+        TOOLKIT
+      </div>
+
+      <h2 class="section-heading">
+        Tools and methods behind the work.
+      </h2>
+
+      <div class="skills">
+        <div class="skill">Python</div>
+        <div class="skill">SQL</div>
+        <div class="skill">Tableau</div>
+        <div class="skill">Power BI</div>
+        <div class="skill">Databricks</div>
+        <div class="skill">Forecasting</div>
+        <div class="skill">Machine Learning</div>
+        <div class="skill">Experimentation</div>
+        <div class="skill">Customer Analytics</div>
+        <div class="skill">AI Analytics</div>
+        <div class="skill">Generative AI</div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FINAL CTA -->
+
+  <section class="final-cta">
+
+    <div class="container">
+
+      <h2>
+        Explore the thinking behind the analysis.
+      </h2>
+
+      <p>
+        Browse case studies covering customer analytics,
+        forecasting, marketing measurement and experimentation.
+      </p>
+
+      <div class="cta-links">
+        <a href="/projects">Explore Projects →</a>
+        <a
+          href="https://www.linkedin.com/in/trapti-bairagi/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+		 LinkedIn ↗
+		</a>
+        <a 
+          href="mailto:trapti.bairagi1701@gmail.com">
+          Email Me ↗
+        </a>
+      </div>
+
+    </div>
+
+  </section>
+
+<Footer />
+  
+
+</body>
+</html>

@@ -1,0 +1,329 @@
+---
+import '../../styles/global.css';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+---
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>Customer Segmentation | Case Study</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #262626;
+      background: #ffffff;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 20px;
+    }
+
+    .hero {
+      padding: 90px 0 70px;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      max-width: 760px;
+      line-height: 1.05;
+      margin-bottom: 25px;
+    }
+
+    .hero p {
+      font-size: 19px;
+      max-width: 680px;
+      line-height: 1.5;
+      color: #555;
+    }
+
+    .hero-image {
+      height: 420px;
+      background: #d8d8d8;
+      margin-top: 45px;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #bbb;
+    }
+
+    .overview {
+      padding: 55px 0;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+    }
+
+    .overview h3 {
+      font-size: 13px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .overview p {
+      color: #666;
+      line-height: 1.5;
+    }
+
+    .case-section {
+      padding: 90px 0;
+      border-top: 1px solid #ddd;
+    }
+
+    .section-number {
+      font-size: 13px;
+      margin-bottom: 20px;
+      color: #777;
+    }
+
+    .case-section h2 {
+      font-size: 38px;
+      margin-bottom: 25px;
+    }
+
+    .case-section p {
+      max-width: 700px;
+      line-height: 1.7;
+      color: #555;
+    }
+
+    .visual-placeholder {
+      margin-top: 45px;
+      height: 330px;
+      background: #e2e2e2;
+    }
+
+    .metrics {
+      margin-top: 45px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .metric {
+      padding: 30px;
+      border: 1px solid #ccc;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .cta {
+      padding: 90px 0;
+      border-top: 1px solid #bbb;
+    }
+
+    .cta h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .cta-links {
+      display: flex;
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .cta-links a {
+      text-decoration: none;
+      font-weight: bold;
+      color: #222;
+    }
+
+    .back-link {
+    display: inline-block;
+    margin-top: 40px;
+    text-decoration: none;
+    color: #666;
+    font-size: 13px;
+    font-weight: 500;
+    }
+
+    .back-link:hover {
+    color: #222;
+    }
+  </style>
+</head>
+
+<body>
+
+ <Navbar />
+
+  <div class="container">
+
+    <a class="back-link" href="/projects">
+      ← Back to All Projects
+    </a>
+
+    <section class="hero">
+
+      <div class="eyebrow">
+        CUSTOMER ANALYTICS
+      </div>
+
+      <h1>
+        Customer Segmentation & Targeting
+      </h1>
+
+      <p>
+        Using behavioral and transactional data to identify distinct customer
+        groups and translate them into actionable growth strategies.
+      </p>
+
+      <div class="hero-image"></div>
+
+    </section>
+
+
+    <section class="overview">
+
+      <div>
+        <h3>Business Problem</h3>
+        <p>Placeholder for the core business challenge.</p>
+      </div>
+
+      <div>
+        <h3>Approach</h3>
+        <p>Placeholder for the analytics methodology.</p>
+      </div>
+
+      <div>
+        <h3>Outcome</h3>
+        <p>Placeholder for the business result.</p>
+      </div>
+
+    </section>
+
+
+    <section class="case-section">
+
+      <div class="section-number">01</div>
+
+      <h2>The Challenge</h2>
+
+      <p>
+        This section will explain the business problem, why it matters,
+        and what questions the analysis needed to answer.
+      </p>
+
+      <div class="visual-placeholder"></div>
+
+    </section>
+
+
+    <section class="case-section">
+
+      <div class="section-number">02</div>
+
+      <h2>What the Data Revealed</h2>
+
+      <p>
+        This section will present the most important analytical insights
+        using selected charts and supporting explanations.
+      </p>
+
+      <div class="visual-placeholder"></div>
+
+    </section>
+
+
+    <section class="case-section">
+
+      <div class="section-number">03</div>
+
+      <h2>The Approach</h2>
+
+      <p>
+        This section will explain the analytical process from data preparation
+        through feature engineering, segmentation and evaluation.
+      </p>
+
+      <div class="visual-placeholder"></div>
+
+    </section>
+
+
+    <section class="case-section">
+
+      <div class="section-number">04</div>
+
+      <h2>The Results</h2>
+
+      <p>
+        This section will summarize the strongest findings and measurable outcomes.
+      </p>
+
+      <div class="metrics">
+
+        <div class="metric">
+          <strong>XX%</strong>
+          Metric placeholder
+        </div>
+
+        <div class="metric">
+          <strong>XX%</strong>
+          Metric placeholder
+        </div>
+
+        <div class="metric">
+          <strong>XX%</strong>
+          Metric placeholder
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <section class="case-section">
+
+      <div class="section-number">05</div>
+
+      <h2>Business Recommendations</h2>
+
+      <p>
+        This section will connect the analysis to concrete actions and decisions.
+      </p>
+
+    </section>
+
+
+    <section class="cta">
+
+      <h2>Go deeper into the analysis.</h2>
+
+      <p>
+        Explore the technical methodology, model evaluation and complete implementation.
+      </p>
+
+      <div class="cta-links">
+        <a href="/projects/customer-segmentation-technical">Technical Analysis →</a>
+        <a href="#">View GitHub ↗</a>
+      </div>
+
+    </section>
+
+  </div>
+<Footer />
+</body>
+</html>

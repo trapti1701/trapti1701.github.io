@@ -1,0 +1,328 @@
+---
+import '../styles/global.css';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>Projects | Analytics Portfolio</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #262626;
+      background: #ffffff;
+    }
+
+    /* HERO */
+    .hero {
+      max-width: 1100px;
+      margin: auto;
+      padding: 80px 20px 70px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: #282828;
+      color: white;
+      border-radius: 20px;
+      padding: 6px 12px;
+      font-size: 10px;
+      font-weight: bold;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      line-height: 1.08;
+      max-width: 650px;
+      font-weight: 650;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #b9b9b9;
+    }
+
+    /* PROJECT AREA */
+    .projects-wrapper {
+      max-width: 1100px;
+      margin: auto;
+      padding: 70px 20px 100px;
+
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 55px;
+    }
+
+    /* SIDEBAR */
+    .sidebar h2 {
+      font-size: 20px;
+      margin-bottom: 5px;
+    }
+
+    .sidebar small {
+      color: #777;
+      display: block;
+      margin-bottom: 25px;
+    }
+
+    .sidebar ul {
+      list-style: none;
+    }
+
+    .sidebar li {
+      margin-bottom: 12px;
+      font-size: 14px;
+      color: #b5b5b5;
+      font-weight: 600;
+    }
+
+    .sidebar li.active {
+      color: #333;
+    }
+
+    /* PROJECT GRID */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 45px 55px;
+    }
+
+    .project-card {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      transition: transform 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .card-top {
+      background: #292929;
+      color: white;
+      min-height: 95px;
+      padding: 18px;
+
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 15px;
+
+      border-radius: 7px 7px 0 0;
+    }
+
+    .card-title {
+      font-size: 17px;
+      line-height: 1.15;
+      font-weight: 650;
+      max-width: 80%;
+    }
+
+    .case-label {
+      border: 1px solid white;
+      border-radius: 20px;
+      padding: 5px 8px;
+      font-size: 8px;
+      white-space: nowrap;
+    }
+
+    .card-image {
+      height: 290px;
+      background:
+        linear-gradient(
+          135deg,
+          #d9d9d9,
+          #969696
+        );
+
+      border-radius: 0 0 7px 7px;
+      position: relative;
+    }
+
+    .arrow {
+      position: absolute;
+      right: 15px;
+      bottom: 15px;
+
+      width: 34px;
+      height: 34px;
+
+      border-radius: 50%;
+      background: white;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      font-size: 18px;
+    }
+
+    @media (max-width: 800px) {
+
+      .nav-links {
+        gap: 15px;
+      }
+
+      .hero h1 {
+        font-size: 38px;
+      }
+
+      .projects-wrapper {
+        grid-template-columns: 1fr;
+      }
+
+      .sidebar {
+        display: none;
+      }
+
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+
+<Navbar />
+
+  <section class="hero">
+
+    <div class="eyebrow">
+      SELECTED WORK
+    </div>
+
+    <h1>
+      Turning data into insights,
+      decisions and measurable impact.
+    </h1>
+
+  </section>
+
+  <hr class="divider" />
+
+
+  <main class="projects-wrapper">
+
+    <aside class="sidebar">
+
+      <h2>Projects</h2>
+      <small>Analytics case studies</small>
+
+      <ul>
+        <li class="active">View All</li>
+        <li>Forecasting</li>
+        <li>Customer Analytics</li>
+        <li>Marketing Analytics</li>
+        <li>Experimentation</li>
+        <li>Machine Learning</li>
+        <li>Business Intelligence</li>
+      </ul>
+
+    </aside>
+
+
+    <section class="project-grid">
+
+      <a class="project-card" href="#">
+
+        <div class="card-top">
+
+          <div class="card-title">
+            Demand Forecasting & Business Planning
+          </div>
+
+          <div class="case-label">
+            CASE STUDY
+          </div>
+
+        </div>
+
+        <div class="card-image">
+          <div class="arrow">↗</div>
+        </div>
+
+      </a>
+
+
+      <a class="project-card" href="/projects/customer-segmentation">
+
+        <div class="card-top">
+
+          <div class="card-title">
+            Customer Segmentation & Targeting
+          </div>
+
+          <div class="case-label">
+            CASE STUDY
+          </div>
+
+        </div>
+
+        <div class="card-image">
+          <div class="arrow">↗</div>
+        </div>
+
+      </a>
+
+
+      <a class="project-card" href="#">
+
+        <div class="card-top">
+
+          <div class="card-title">
+            Marketing Mix Modeling & Budget Optimization
+          </div>
+
+          <div class="case-label">
+            CASE STUDY
+          </div>
+
+        </div>
+
+        <div class="card-image">
+          <div class="arrow">↗</div>
+        </div>
+
+      </a>
+
+
+      <a class="project-card" href="#">
+
+        <div class="card-top">
+
+          <div class="card-title">
+            Experimentation & A/B Testing
+          </div>
+
+          <div class="case-label">
+            CASE STUDY
+          </div>
+
+        </div>
+
+        <div class="card-image">
+          <div class="arrow">↗</div>
+        </div>
+
+      </a>
+
+    </section>
+
+  </main>
+<Footer />
+</body>
+</html>

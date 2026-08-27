@@ -1,0 +1,278 @@
+---
+import '../../styles/global.css';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+---
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>Customer Segmentation | Technical Analysis</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #262626;
+      background: #ffffff;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 0 20px;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 45px;
+      text-decoration: none;
+      color: #444;
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 45px 0 70px;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      line-height: 1.05;
+      max-width: 750px;
+      margin-bottom: 25px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      font-size: 18px;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    .tools {
+      margin-top: 30px;
+      font-size: 13px;
+      color: #666;
+    }
+
+    .technical-section {
+      padding: 75px 0;
+      border-top: 1px solid #ddd;
+    }
+
+    .section-number {
+      font-size: 12px;
+      color: #777;
+      margin-bottom: 15px;
+    }
+
+    .technical-section h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .technical-section p {
+      max-width: 720px;
+      line-height: 1.7;
+      color: #555;
+    }
+
+    .visual-placeholder {
+      height: 320px;
+      background: #e2e2e2;
+      margin-top: 35px;
+    }
+
+    .code-placeholder {
+      margin-top: 35px;
+      background: #252525;
+      color: white;
+      padding: 30px;
+      min-height: 180px;
+      font-family: Consolas, monospace;
+      border-radius: 4px;
+    }
+
+    .github-cta {
+      padding: 80px 0;
+      border-top: 1px solid #bbb;
+    }
+
+    .github-cta h2 {
+      font-size: 34px;
+      margin-bottom: 20px;
+    }
+
+    .github-cta a {
+      text-decoration: none;
+      font-weight: bold;
+      color: #222;
+    }
+  </style>
+</head>
+
+<body>
+
+  <Navbar />
+
+  <div class="container">
+
+    <a class="back-link" href="/projects/customer-segmentation">
+      ← Back to Case Study
+    </a>
+
+    <section class="hero">
+
+      <div class="eyebrow">
+        TECHNICAL ANALYSIS
+      </div>
+
+      <h1>
+        Customer Segmentation:
+        Technical Implementation
+      </h1>
+
+      <p>
+        Detailed walkthrough of the data preparation, feature engineering,
+        segmentation methodology, model evaluation and implementation.
+      </p>
+
+      <div class="tools">
+        Python · SQL · Pandas · Scikit-learn · Clustering
+      </div>
+
+    </section>
+
+
+    <section class="technical-section">
+
+      <div class="section-number">01</div>
+
+      <h2>Data Preparation</h2>
+
+      <p>
+        Placeholder for data sources, cleaning logic, transformations,
+        missing-value handling and dataset preparation.
+      </p>
+
+      <div class="visual-placeholder"></div>
+
+    </section>
+
+
+    <section class="technical-section">
+
+      <div class="section-number">02</div>
+
+      <h2>Exploratory Analysis</h2>
+
+      <p>
+        Placeholder for distributions, relationships, customer behavior
+        patterns and important exploratory findings.
+      </p>
+
+      <div class="visual-placeholder"></div>
+
+    </section>
+
+
+    <section class="technical-section">
+
+      <div class="section-number">03</div>
+
+      <h2>Feature Engineering</h2>
+
+      <p>
+        Placeholder for RFM variables, customer-level features,
+        scaling and transformations.
+      </p>
+
+      <div class="code-placeholder">
+        # Python code will go here later
+      </div>
+
+    </section>
+
+
+    <section class="technical-section">
+
+      <div class="section-number">04</div>
+
+      <h2>Model Selection</h2>
+
+      <p>
+        Placeholder for cluster selection, model comparison,
+        silhouette scores and evaluation criteria.
+      </p>
+
+      <div class="visual-placeholder"></div>
+
+    </section>
+
+
+    <section class="technical-section">
+
+      <div class="section-number">05</div>
+
+      <h2>Model Evaluation</h2>
+
+      <p>
+        Placeholder for validation, stability checks and interpretation
+        of the final segmentation model.
+      </p>
+
+      <div class="visual-placeholder"></div>
+
+    </section>
+
+
+    <section class="technical-section">
+
+      <div class="section-number">06</div>
+
+      <h2>Implementation</h2>
+
+      <p>
+        Placeholder for reusable Python functions, workflow structure
+        and deployment or refresh logic.
+      </p>
+
+      <div class="code-placeholder">
+        # Implementation code will go here later
+      </div>
+
+    </section>
+
+
+    <section class="github-cta">
+
+      <h2>Explore the complete project.</h2>
+
+      <p>
+        View the full notebooks, scripts and project structure on GitHub.
+      </p>
+
+      <br />
+
+      <a href="#">
+        View GitHub Repository ↗
+      </a>
+
+    </section>
+
+  </div>
+<Footer />
+</body>
+</html>
